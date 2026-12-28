@@ -3,7 +3,6 @@
 **A Quantitative Validation of the NIST SP 800-207 Standard against Ransomware Propagation**
 
 **Author:** Precious Ebuka Okeke  
-**Student ID:** 2311134  
 **Module:** HCS 512 Final Project  
 **Institution:** School of Design and Informatics, Abertay University, Dundee, UK  
 **Year:** 2025/26
@@ -23,7 +22,6 @@ The results provide empirical, forensic timing data supporting ZTNA adoption for
 
 ## Repository Contents
 - `2311134_HCS512_Dissertation.pdf` — Full dissertation (PDF)
-- Polished Word versions of the dissertation
 - `scripts/` — Python orchestration scripts used for Topology A and Topology B
 - Raw experimental data tables (included in the dissertation)
 
